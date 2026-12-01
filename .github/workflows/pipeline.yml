@@ -106,7 +106,7 @@ jobs:
 
       - name: Log in to GHCR
         if: steps.identity.outputs.deployable == 'true' && steps.target.outputs.publish == 'true'
-        uses: docker/login-action@v3
+        uses: docker/login-action@v4
         with:
           registry: ghcr.io
           username: ${{ github.actor }}
