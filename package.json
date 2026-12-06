@@ -21,7 +21,7 @@
     "api:types": "pnpm dlx --package openapi-typescript@7.13.0 --package typescript@5.9.3 openapi-typescript https://dev-milanko.hexalis.org/api/v1/openapi.json -o src/server/integrations/milanko-api/schema.d.ts"
   },
   "dependencies": {
-    "@hexalis/components": "0.2.0",
+    "@hexalis/components": "0.3.0",
     "@hexalis/design-system": "0.2.0",
     "d3-array": "^3.2.5",
     "d3-scale": "^4.0.3",
